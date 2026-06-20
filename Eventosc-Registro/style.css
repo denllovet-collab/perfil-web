@@ -1,0 +1,45 @@
+.filtros {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.filtros input,
+.filtros select {
+  padding: 8px;
+}
+
+.eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card-evento {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card-evento:hover {
+  transform: scale(1.03);
+}
+
+.badge {
+  background: #b388eb;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.stats {
+  margin: 10px 0;
+}
+
+.acciones {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

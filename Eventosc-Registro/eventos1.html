@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/registro.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Sistema de Eventos</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="registro.html" class="active">Registrar Participante</a>
+    <a href="participantes.html">Ver Participantes</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Registro de Participante</h2>
+
+  <form class="form">
+
+    <label>Evento *</label>
+    <select required>
+      <option>Selecciona un evento</option>
+      <option>Conferencia de Diseño Web</option>
+    </select>
+
+    <label>Tipo de participante *</label>
+    <select required>
+      <option>Asistente</option>
+      <option>Ponente</option>
+    </select>
+
+    <label>Nombre completo *</label>
+    <input type="text" required>
+
+    <label>Email *</label>
+    <input type="email" required>
+
+    <label>Empresa / Institución</label>
+    <input type="text">
+
+    <label>Nivel de experiencia</label>
+    <select>
+      <option>Básico</option>
+      <option>Intermedio</option>
+      <option>Avanzado</option>
+    </select>
+
+    <button class="btn">Registrar</button>
+    <a href="index.html" class="btn cancel">Cancelar</a>
+
+  </form>
+</div>
+
+</body>
+</html>

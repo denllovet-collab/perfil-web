@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Portafolio Web | Bootstrap 5</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --lila-principal: #c8a2c8;
+      --lila-claro: #f3e5f5;
+      --lila-oscuro: #a381a3;
+    }
+
+    .profile-img {
+      width: 150px; 
+      height: 150px;
+      object-fit: cover;
+      border: 5px solid var(--lila-principal);
+    }
+
+    .card-proyecto {
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card-proyecto:hover {
+      background-color: var(--lila-claro) !important;
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(200, 162, 200, 0.4) !important;
+    }
+
+    .btn-lila {
+      background-color: var(--lila-principal);
+      border-color: var(--lila-principal);
+      color: white;
+    }
+
+    .btn-lila:hover {
+      background-color: var(--lila-oscuro);
+      border-color: var(--lila-oscuro);
+      color: white;
+    }
+
+    .progress-bar {
+      background-color: var(--lila-principal) !important;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    /* Estilo adicional para el botón de regreso */
+    .btn-regreso {
+      margin-top: 80px;
+      margin-bottom: -40px;
+    }
+    .perfil-fondo {
+  background-image: url("fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 0;
+}
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Mi Portafolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container btn-regreso">
+    <a href="https://jdata.com.mx/SaberMas/index.html" class="btn btn-outline-secondary btn-sm">
+        <i class="bi bi-arrow-left"></i> Regresar a Inicio
+    </a>
+</div>
+
+<section id="perfil" class="mt-5 perfil-fondo">
+  <div class="container">
+  <div class="row align-items-center text-center text-md-start">
+    <div class="col-md-4 text-center">
+      <img src="perfil.jpg" class="profile-img rounded-circle shadow mb-3" alt="Foto de Denisse Llovet">
+    </div>
+    <div class="col-md-8">
+      <h1 class="fw-bold">Denisse Llovet</h1>
+      <h5 class="text-muted">Estudiante de Desarrollo Web Frontend</h5>
+      <p class="mt-3">
+        Soy estudiante de desarrollo web interesada en crear sitios modernos,
+        accesibles y responsivos utilizando HTML, CSS y Bootstrap.
+      </p>
+      <a href="#contacto" class="btn btn-lila">Contáctame</a>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="bg-light"> <div class="container">
+    <h2 class="text-center mb-5">Proyectos</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="card card-proyecto shadow h-100">
+          <div class="card-body d-flex flex-column justify-content-center">
+            <i class="bi bi-person-badge fs-1 mb-3 text-muted"></i> <h5 class="card-title fw-bold">Perfil-personal</h5>
+            <p class="card-text">Diseño de marca personal y biografía profesional.</p>
+            <div class="d-flex gap-2 mt-auto justify-content-center">
+  <a href="Perfil-personal/index.html" class="btn btn-lila btn-sm">
+    Ver Proyecto
+  </a>
+  <a href="Perfil-personal/Entregable1.pdf" 
+     class="btn btn-outline-secondary btn-sm"
+     target="_blank">
+    <i class="bi bi-file-earmark-pdf"></i> Entregable
+  </a>
+</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-proyecto shadow h-100">
+          <div class="card-body d-flex flex-column justify-content-center">
+            <i class="bi bi-file-earmark-text fs-1 mb-3 text-muted"></i> <h5 class="card-title fw-bold">Formulario</h5>
+            <p class="card-text">Formulario de contacto con validaciones de Bootstrap.</p>
+            <div class="d-flex gap-2 mt-auto justify-content-center">
+  <a href="Formulario/formulario.html" class="btn btn-lila btn-sm">
+    Ver Proyecto
+  </a>
+  <a href="Formulario/Entregable3.pdf" class="btn btn-outline-secondary btn-sm" target="_blank">
+    <i class="bi bi-file-earmark-pdf"></i> Entregable
+  </a>
+</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card card-proyecto shadow h-100">
+          <div class="card-body d-flex flex-column justify-content-center">
+            <i class="bi bi-code-slash fs-1 mb-3 text-muted"></i> <h5 class="card-title fw-bold">Proyectos-realizados</h5>
+            <p class="card-text">Recopilación de trabajos prácticos de desarrollo frontend.</p>
+            <div class="d-flex gap-2 mt-auto justify-content-center">
+  <a href="Proyectos-realizados/index.html" class="btn btn-lila btn-sm">
+    Ver Proyecto
+  </a>
+  <a href="Proyectos-realizados/Entregable2.pdf" class="btn btn-outline-secondary btn-sm" target="_blank">
+    <i class="bi bi-file-earmark-pdf"></i> Entregable
+  </a>
+</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="habilidades" class="container mt-5">
+  <h2 class="text-center mb-4">Habilidades</h2>
+  <div class="text-center mb-4">
+    <button class="btn btn-lila shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#listaHabilidades">
+      <i class="bi bi-eye-fill me-2"></i> Ver mis habilidades
+    </button>
+  </div>
+  <div class="collapse" id="listaHabilidades">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="mb-1 fw-bold">HTML</p>
+        <div class="progress mb-3 shadow-sm"><div class="progress-bar" style="width: 80%">80%</div></div>
+        <p class="mb-1 fw-bold">CSS</p>
+        <div class="progress mb-3 shadow-sm"><div class="progress-bar" style="width: 70%">70%</div></div>
+      </div>
+      <div class="col-md-6">
+        <p class="mb-1 fw-bold">Bootstrap 5</p>
+        <div class="progress mb-3 shadow-sm"><div class="progress-bar" style="width: 75%">75%</div></div>
+        <p class="mb-1 fw-bold">JavaScript</p>
+        <div class="progress mb-3 shadow-sm"><div class="progress-bar" style="width: 50%">50%</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contacto</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6 bg-white p-4 rounded shadow">
+        <form id="contactForm">
+          <div class="mb-3">
+            <label class="form-label fw-bold">Nombre</label>
+            <div class="input-group">
+                <span class="input-group-text bg-lila text-white"><i class="bi bi-person"></i></span>
+                <input type="text" class="form-control" placeholder="Tu nombre" required>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-bold">Correo electrónico</label>
+            <input type="email" class="form-control" placeholder="nombre@ejemplo.com" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-bold">Asunto</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-bold">Mensaje</label>
+            <textarea class="form-control" rows="4" required></textarea>
+          </div>
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="terms" required>
+            <label class="form-check-label" for="terms">Acepto términos y condiciones</label>
+          </div>
+          <div class="d-grid gap-2 d-md-block">
+            <button type="submit" class="btn btn-lila px-4">Enviar</button>
+            <button type="reset" class="btn btn-outline-secondary px-4">Limpiar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center p-4">
+  <p class="mb-2">© 2026 Denisse Llovet | Todos los derechos reservados</p>
+  <div class="fs-4">
+    <a href="https://www.instagram.com/llovi_tattoo?igsh=MThnNTBzZm1kMHd3YQ%3D%3D&utm_source=qr" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="text-white"><i class="bi bi-github"></i></a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

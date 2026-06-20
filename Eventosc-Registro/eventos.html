@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Eventos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/eventos.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Sistema de Eventos</h1>
+  <nav>
+    <a href="index.html" class="active">Inicio</a>
+    <a href="registro.html">Registrar Participante</a>
+    <a href="participantes.html">Ver Participantes</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <h2>Eventos Disponibles</h2>
+
+  <!-- Filtros (solo visuales) -->
+  <div class="filtros">
+    <input type="text" placeholder="Buscar evento">
+    <select>
+      <option>Categoría</option>
+      <option>Diseño</option>
+      <option>Desarrollo</option>
+    </select>
+    <select>
+      <option>Ordenar por</option>
+      <option>Más recientes</option>
+      <option>Más participantes</option>
+    </select>
+  </div>
+
+  <div class="eventos">
+
+    <!-- Evento -->
+    <div class="card-evento">
+      <h3>Conferencia de Diseño Web</h3>
+      <p><strong>Fecha:</strong> 15 Marzo 2026 - 10:00 AM</p>
+      <p><strong>Lugar:</strong> CDMX</p>
+      <p>Evento enfocado en tendencias de diseño web moderno.</p>
+      <span class="badge">Diseño</span>
+
+      <div class="stats">
+        👥 25 participantes | 🎤 3 ponentes
+      </div>
+
+      <div class="acciones">
+        <a href="#" class="btn">Ver Detalles</a>
+        <a href="registro.html" class="btn">Registrar</a>
+        <a href="participantes.html" class="btn">Ver Participantes</a>
+      </div>
+    </div>
+
+    <!-- Puedes duplicar esta card para tener mínimo 4 eventos -->
+
+  </div>
+</div>
+
+</body>
+</html>
